@@ -1,0 +1,10 @@
+---
+import Terms from '../../components/Terms.astro';
+import { TERMS_LOCALES, type TermsLocale } from '../../terms/content';
+
+export function getStaticPaths() {
+  return TERMS_LOCALES.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+}
+const lang = Astro.params.lang as TermsLocale;
+---
+<Terms lang={lang} />

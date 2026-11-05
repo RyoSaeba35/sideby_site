@@ -2,6 +2,7 @@
 import { STRINGS, LOCALES, NATIVE_NAME, HREFLANG, homePath, CONTACT_EMAIL, privacyPath, type Locale } from '../i18n';
 import { DESTS, guidePath, guideExists, GUIDE_UI } from '../guides';
 import { FAMILY_UI, PAIRS, familyExists, familyPath } from '../family/content';
+import { TERMS_LABEL, termsPath } from '../terms/content';
 
 interface Props { lang: Locale; alternates: Partial<Record<Locale, string>> }
 const { lang, alternates } = Astro.props;
@@ -22,6 +23,7 @@ const pairs = PAIRS.filter((k) => familyExists(k, lang));
   )}
   <nav>
     <a href={privacyPath(lang)}>{t.privacy}</a>
+    <a href={termsPath(lang)}>{TERMS_LABEL[lang]}</a>
     <a href={`mailto:${CONTACT_EMAIL}`}>{t.contact}</a>
   </nav>
   <nav class="foot-langs" aria-label={t.langLabel}>
