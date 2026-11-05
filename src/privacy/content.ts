@@ -18,7 +18,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Last updated: 22 October 2026',
     intro: 'Sideby is an offline translator, designed so that your conversations, your voice and your photos stay on your phone. This policy explains what that means in practice.',
     sections: [
-      { h: 'Who we are', p: ['Sideby is published by Galerne Studio (Pierre Libran, sole trader), Lyon, France. Contact: galernestudio.support@proton.me'] },
+      { h: 'Who we are', p: ['Sideby is published by Galerne Studio (Pierre Libran, sole trader), Lyon, France. Contact: contact@galernestudio.com'] },
       { h: 'What Sideby does not collect', p: ['Sideby has no account, no ads and no tracking. Galerne Studio has no server that receives your conversations, voice, photos or translations.'] },
       { h: 'Microphone and voice', p: ["The mic is only used to recognise what you say so it can be translated. With the offline engines Parakeet + SenseVoice (default) or Whisper, your voice is processed entirely on the phone. The audio is not recorded, kept or sent anywhere.", "If you choose the System engine in the app, recognition is handled by your phone's speech service (usually Google), which may process the audio under its own privacy rules."] },
       { h: 'Camera and photos', p: ['Photo translation reads the text in the picture on your phone. Photos are not uploaded and are not saved by Sideby.'] },
@@ -40,7 +40,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Dernière mise à jour : 22 octobre 2026',
     intro: 'Sideby est un traducteur hors ligne, conçu pour que vos conversations, votre voix et vos photos restent sur votre téléphone. Cette politique explique ce que cela veut dire concrètement.',
     sections: [
-      { h: 'Qui sommes-nous', p: ['Sideby est édité par Galerne Studio (Pierre Libran, entrepreneur individuel), Lyon, France. Contact : galernestudio.support@proton.me'] },
+      { h: 'Qui sommes-nous', p: ['Sideby est édité par Galerne Studio (Pierre Libran, entrepreneur individuel), Lyon, France. Contact : contact@galernestudio.com'] },
       { h: 'Ce que Sideby ne collecte pas', p: ['Sideby n\'a ni compte, ni publicité, ni pistage. Galerne Studio n\'a aucun serveur qui reçoit vos conversations, votre voix, vos photos ou vos traductions.'] },
       { h: 'Micro et voix', p: ["Le micro sert uniquement à reconnaître ce que vous dites pour le traduire. Avec les moteurs hors ligne Parakeet + SenseVoice (par défaut) ou Whisper, la voix est traitée entièrement sur le téléphone. L'audio n'est ni enregistré, ni conservé, ni envoyé.", "Si vous choisissez le moteur Système dans l'application, la reconnaissance est assurée par le service vocal de votre téléphone (en général Google), qui peut traiter l'audio selon ses propres règles de confidentialité."] },
       { h: 'Appareil photo et photos', p: ['La traduction de photos lit le texte de l\'image sur votre téléphone. Les photos ne sont pas envoyées et ne sont pas enregistrées par Sideby.'] },
@@ -62,7 +62,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Zuletzt aktualisiert: 22. Oktober 2026',
     intro: 'Sideby ist ein Offline-Übersetzer und so gebaut, dass Ihre Gespräche, Ihre Stimme und Ihre Fotos auf Ihrem Handy bleiben. Diese Erklärung zeigt, was das konkret bedeutet.',
     sections: [
-      { h: 'Wer wir sind', p: ['Sideby wird von Galerne Studio (Pierre Libran, Einzelunternehmer), Lyon, Frankreich, herausgegeben. Kontakt: galernestudio.support@proton.me'] },
+      { h: 'Wer wir sind', p: ['Sideby wird von Galerne Studio (Pierre Libran, Einzelunternehmer), Lyon, Frankreich, herausgegeben. Kontakt: contact@galernestudio.com'] },
       { h: 'Was Sideby nicht erhebt', p: ['Sideby hat kein Konto, keine Werbung und kein Tracking. Galerne Studio betreibt keinen Server, der Ihre Gespräche, Ihre Stimme, Ihre Fotos oder Übersetzungen empfängt.'] },
       { h: 'Mikrofon und Stimme', p: ["Das Mikrofon dient nur dazu, Ihre Worte für die Übersetzung zu erkennen. Mit den Offline-Engines Parakeet + SenseVoice (Standard) oder Whisper wird Ihre Stimme vollständig auf dem Handy verarbeitet. Die Aufnahme wird weder gespeichert noch versendet.", "Wenn Sie in der App die Engine „System“ wählen, übernimmt der Sprachdienst Ihres Handys (meist Google) die Erkennung und kann die Aufnahme nach seinen eigenen Datenschutzregeln verarbeiten."] },
       { h: 'Kamera und Fotos', p: ['Die Foto-Übersetzung liest den Text im Bild auf Ihrem Handy. Fotos werden weder hochgeladen noch von Sideby gespeichert.'] },
@@ -84,7 +84,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Última actualización: 22 de octubre de 2026',
     intro: 'Sideby es un traductor sin conexión, diseñado para que tus conversaciones, tu voz y tus fotos se queden en tu móvil. Esta política explica lo que eso significa en la práctica.',
     sections: [
-      { h: 'Quiénes somos', p: ['Sideby lo publica Galerne Studio (Pierre Libran, empresario individual), Lyon, Francia. Contacto: galernestudio.support@proton.me'] },
+      { h: 'Quiénes somos', p: ['Sideby lo publica Galerne Studio (Pierre Libran, empresario individual), Lyon, Francia. Contacto: contact@galernestudio.com'] },
       { h: 'Lo que Sideby no recoge', p: ['Sideby no tiene cuentas, ni anuncios, ni rastreo. Galerne Studio no tiene ningún servidor que reciba tus conversaciones, tu voz, tus fotos o tus traducciones.'] },
       { h: 'Micrófono y voz', p: ["El micrófono solo sirve para reconocer lo que dices y traducirlo. Con los motores sin conexión Parakeet + SenseVoice (por defecto) o Whisper, tu voz se procesa por completo en el móvil. El audio no se graba, no se guarda y no se envía.", "Si eliges el motor Sistema en la app, el reconocimiento lo hace el servicio de voz de tu móvil (normalmente Google), que puede tratar el audio según sus propias normas de privacidad."] },
       { h: 'Cámara y fotos', p: ['La traducción de fotos lee el texto de la imagen en tu móvil. Las fotos no se suben y Sideby no las guarda.'] },
@@ -106,7 +106,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Ultimo aggiornamento: 22 ottobre 2026',
     intro: 'Sideby è un traduttore offline, progettato perché conversazioni, voce e foto restino sul tuo telefono. Questa informativa spiega cosa significa in pratica.',
     sections: [
-      { h: 'Chi siamo', p: ['Sideby è pubblicato da Galerne Studio (Pierre Libran, ditta individuale), Lione, Francia. Contatto: galernestudio.support@proton.me'] },
+      { h: 'Chi siamo', p: ['Sideby è pubblicato da Galerne Studio (Pierre Libran, ditta individuale), Lione, Francia. Contatto: contact@galernestudio.com'] },
       { h: 'Cosa Sideby non raccoglie', p: ['Sideby non ha account, pubblicità o tracciamento. Galerne Studio non ha alcun server che riceva le tue conversazioni, la tua voce, le tue foto o le tue traduzioni.'] },
       { h: 'Microfono e voce', p: ["Il microfono serve solo a riconoscere ciò che dici per tradurlo. Con i motori offline Parakeet + SenseVoice (predefinito) o Whisper, la tua voce viene elaborata interamente sul telefono. L'audio non viene registrato, conservato né inviato.", "Se nell'app scegli il motore Sistema, il riconoscimento è affidato al servizio vocale del telefono (di solito Google), che può trattare l'audio secondo le proprie regole sulla privacy."] },
       { h: 'Fotocamera e foto', p: ['La traduzione di foto legge il testo dell\'immagine sul telefono. Le foto non vengono caricate e Sideby non le salva.'] },
@@ -128,7 +128,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Laatst bijgewerkt: 22 oktober 2026',
     intro: 'Sideby is een offline vertaler, zo ontworpen dat je gesprekken, je stem en je foto\'s op je telefoon blijven. Dit beleid legt uit wat dat in de praktijk betekent.',
     sections: [
-      { h: 'Wie we zijn', p: ['Sideby wordt uitgegeven door Galerne Studio (Pierre Libran, eenmanszaak), Lyon, Frankrijk. Contact: galernestudio.support@proton.me'] },
+      { h: 'Wie we zijn', p: ['Sideby wordt uitgegeven door Galerne Studio (Pierre Libran, eenmanszaak), Lyon, Frankrijk. Contact: contact@galernestudio.com'] },
       { h: 'Wat Sideby niet verzamelt', p: ['Sideby heeft geen account, geen advertenties en geen tracking. Galerne Studio heeft geen server die je gesprekken, stem, foto\'s of vertalingen ontvangt.'] },
       { h: 'Microfoon en stem', p: ["De microfoon wordt alleen gebruikt om te herkennen wat je zegt, zodat het vertaald kan worden. Met de offline engines Parakeet + SenseVoice (standaard) of Whisper wordt je stem volledig op de telefoon verwerkt. Het geluid wordt niet opgenomen, bewaard of verstuurd.", "Kies je in de app de engine Systeem, dan doet de spraakdienst van je telefoon (meestal Google) de herkenning, en die kan het geluid verwerken volgens zijn eigen privacyregels."] },
       { h: 'Camera en foto\'s', p: ['Foto-vertaling leest de tekst in de afbeelding op je telefoon. Foto\'s worden niet geüpload en niet door Sideby bewaard.'] },
@@ -150,7 +150,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Ostatnia aktualizacja: 22 października 2026',
     intro: 'Sideby to tłumacz offline zaprojektowany tak, aby Twoje rozmowy, głos i zdjęcia zostawały na Twoim telefonie. Ta polityka wyjaśnia, co to oznacza w praktyce.',
     sections: [
-      { h: 'Kim jesteśmy', p: ['Sideby wydaje Galerne Studio (Pierre Libran, jednoosobowa działalność gospodarcza), Lyon, Francja. Kontakt: galernestudio.support@proton.me'] },
+      { h: 'Kim jesteśmy', p: ['Sideby wydaje Galerne Studio (Pierre Libran, jednoosobowa działalność gospodarcza), Lyon, Francja. Kontakt: contact@galernestudio.com'] },
       { h: 'Czego Sideby nie zbiera', p: ['Sideby nie ma kont, reklam ani śledzenia. Galerne Studio nie ma żadnego serwera, który odbierałby Twoje rozmowy, głos, zdjęcia czy tłumaczenia.'] },
       { h: 'Mikrofon i głos', p: ["Mikrofon służy wyłącznie do rozpoznawania tego, co mówisz, aby to przetłumaczyć. Z silnikami offline Parakeet + SenseVoice (domyślnie) lub Whisper Twój głos jest przetwarzany w całości na telefonie. Dźwięk nie jest nagrywany, przechowywany ani wysyłany.", "Jeśli w aplikacji wybierzesz silnik Systemowy, rozpoznawaniem zajmuje się usługa mowy Twojego telefonu (zwykle Google), która może przetwarzać dźwięk zgodnie z własnymi zasadami prywatności."] },
       { h: 'Aparat i zdjęcia', p: ['Tłumaczenie zdjęć odczytuje tekst z obrazu na telefonie. Zdjęcia nie są wysyłane i Sideby ich nie zapisuje.'] },
@@ -172,7 +172,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: 'Última atualização: 22 de outubro de 2026',
     intro: 'O Sideby é um tradutor offline, pensado para que as suas conversas, a sua voz e as suas fotos fiquem no seu telemóvel. Esta política explica o que isso significa na prática.',
     sections: [
-      { h: 'Quem somos', p: ['O Sideby é publicado pela Galerne Studio (Pierre Libran, empresário em nome individual), Lyon, França. Contacto: galernestudio.support@proton.me'] },
+      { h: 'Quem somos', p: ['O Sideby é publicado pela Galerne Studio (Pierre Libran, empresário em nome individual), Lyon, França. Contacto: contact@galernestudio.com'] },
       { h: 'O que o Sideby não recolhe', p: ['O Sideby não tem contas, anúncios nem rastreio. A Galerne Studio não tem nenhum servidor que receba as suas conversas, voz, fotos ou traduções.'] },
       { h: 'Microfone e voz', p: ["O microfone serve apenas para reconhecer o que diz, para o traduzir. Com os motores offline Parakeet + SenseVoice (predefinido) ou Whisper, a sua voz é processada inteiramente no telemóvel. O áudio não é gravado, guardado nem enviado.", "Se escolher o motor Sistema na app, o reconhecimento é feito pelo serviço de voz do telemóvel (normalmente a Google), que pode tratar o áudio segundo as suas próprias regras de privacidade."] },
       { h: 'Câmara e fotos', p: ['A tradução de fotos lê o texto da imagem no telemóvel. As fotos não são enviadas e o Sideby não as guarda.'] },
@@ -194,7 +194,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: '最近更新：2026 年 10 月 22 日',
     intro: 'Sideby 是一款离线翻译应用，设计目标就是让你的对话、语音和照片都留在你的手机上。本政策说明这在实际中意味着什么。',
     sections: [
-      { h: '我们是谁', p: ['Sideby 由 Galerne Studio（Pierre Libran，个体经营者，法国里昂）发布。联系方式：galernestudio.support@proton.me'] },
+      { h: '我们是谁', p: ['Sideby 由 Galerne Studio（Pierre Libran，个体经营者，法国里昂）发布。联系方式：contact@galernestudio.com'] },
       { h: 'Sideby 不收集什么', p: ['Sideby 无需注册账号，没有广告，也不做追踪。Galerne Studio 没有任何服务器接收你的对话、语音、照片或翻译内容。'] },
       { h: '麦克风和语音', p: ["麦克风只用于识别你说的话以便翻译。使用离线引擎 Parakeet + SenseVoice（默认）或 Whisper 时，语音完全在手机上处理，不会被录制、保存或发送。", "如果你在应用中选择“系统”引擎，语音识别将由手机的语音服务（通常是 Google）完成，该服务可能按照其自身的隐私规则处理音频。"] },
       { h: '相机和照片', p: ['拍照翻译在手机上识别图片中的文字。照片不会上传，Sideby 也不会保存照片。'] },
@@ -216,7 +216,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: '最終更新日：2026 年 10 月 22 日',
     intro: 'Sideby はオフライン翻訳アプリです。会話、音声、写真がスマホの中にとどまるように作られています。このポリシーでは、それが具体的に何を意味するかを説明します。',
     sections: [
-      { h: '運営者', p: ['Sideby は Galerne Studio（Pierre Libran、個人事業主、フランス・リヨン）が提供しています。連絡先：galernestudio.support@proton.me'] },
+      { h: '運営者', p: ['Sideby は Galerne Studio（Pierre Libran、個人事業主、フランス・リヨン）が提供しています。連絡先：contact@galernestudio.com'] },
       { h: 'Sideby が収集しないもの', p: ['Sideby にはアカウントも広告もトラッキングもありません。Galerne Studio には、あなたの会話、音声、写真、翻訳を受け取るサーバーはありません。'] },
       { h: 'マイクと音声', p: ["マイクは、話した内容を認識して翻訳するためだけに使います。オフラインエンジンの Parakeet + SenseVoice（初期設定）または Whisper を使う場合、音声はすべてスマホの中で処理され、録音、保存、送信されることはありません。", "アプリで「システム」エンジンを選んだ場合、音声認識はスマホの音声サービス（通常は Google）が行い、そのサービス自身のプライバシー規約に従って音声が処理されることがあります。"] },
       { h: 'カメラと写真', p: ['写真翻訳は、スマホ上で画像内の文字を読み取ります。写真がアップロードされることはなく、Sideby が保存することもありません。'] },
@@ -238,7 +238,7 @@ export const PRIVACY: Record<Locale, PrivacyPage> = {
     updated: '최종 업데이트: 2026년 10월 22일',
     intro: 'Sideby는 오프라인 번역 앱으로, 대화와 음성, 사진이 휴대폰 안에만 머물도록 만들어졌습니다. 이 방침은 그것이 실제로 무엇을 뜻하는지 설명합니다.',
     sections: [
-      { h: '운영자', p: ['Sideby는 Galerne Studio(Pierre Libran, 개인사업자, 프랑스 리옹)가 제공합니다. 문의: galernestudio.support@proton.me'] },
+      { h: '운영자', p: ['Sideby는 Galerne Studio(Pierre Libran, 개인사업자, 프랑스 리옹)가 제공합니다. 문의: contact@galernestudio.com'] },
       { h: 'Sideby가 수집하지 않는 것', p: ['Sideby에는 계정도, 광고도, 추적도 없습니다. Galerne Studio에는 대화, 음성, 사진, 번역을 받는 서버가 없습니다.'] },
       { h: '마이크와 음성', p: ["마이크는 번역을 위해 말한 내용을 인식하는 데만 사용됩니다. 오프라인 엔진 Parakeet + SenseVoice(기본) 또는 Whisper를 쓰면 음성은 모두 휴대폰에서 처리되며, 녹음, 저장, 전송되지 않습니다.", "앱에서 \"시스템\" 엔진을 선택하면 휴대폰의 음성 서비스(보통 Google)가 인식을 맡으며, 해당 서비스의 개인정보 규정에 따라 음성을 처리할 수 있습니다."] },
       { h: '카메라와 사진', p: ['사진 번역은 휴대폰에서 이미지 속 글자를 읽습니다. 사진은 업로드되지 않으며 Sideby가 저장하지도 않습니다.'] },

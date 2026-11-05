@@ -9,7 +9,7 @@ export * from './types';
 export const STRINGS: Record<Locale, Strings> = { en, fr, de, es, it, nl, pl, pt, zh, ja, ko };
 
 export const PACKAGE_ID = 'com.galernestudio.sideby';
-export const CONTACT_EMAIL = 'galernestudio.support@proton.me';
+export const CONTACT_EMAIL = 'contact@galernestudio.com';
 
 const PLAY_HL: Record<Locale, string> = {
   en: 'en', fr: 'fr', de: 'de', es: 'es', it: 'it', nl: 'nl', pl: 'pl', pt: 'pt-PT', zh: 'zh-CN', ja: 'ja', ko: 'ko',
