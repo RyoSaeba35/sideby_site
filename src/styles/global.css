@@ -173,9 +173,7 @@ section h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 700; }
 .plan.trial { background: transparent; border-style: dashed; }
 .plan.trial p { margin-top: 10px; color: var(--muted); }
 .plan.pro { border: 2px solid var(--brand); }
-.amount { margin-top: 14px; color: var(--muted); }
-.amount strong { font: 700 2rem/1 var(--display); color: var(--ink); margin-right: 4px; }
-.alt { margin-top: 6px; color: var(--muted); font-size: 0.95rem; }
+.billing { margin-top: 10px; color: var(--muted); }
 .plan ul { margin: 18px 0 0; padding: 0; list-style: none; }
 .plan li { padding-left: 24px; position: relative; margin-top: 8px; }
 .plan li::before {

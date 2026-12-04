@@ -161,5 +161,69 @@ const japan: GuideContent = {
       { q: '상대방은 일본어로 대답해도 되나요?', a: '네. 각자 마이크가 있어서 나는 내 언어로, 상대는 일본어로 말하면 Sideby가 번역을 하나씩 읽어 줍니다.' },
     ],
   },
+  el: {
+    metaTitle: 'Μεταφραστής χωρίς internet για την Ιαπωνία | Sideby',
+    metaDesc: 'Ταξιδεύετε στην Ιαπωνία; Το Sideby μεταφράζει φωναχτά τις συνομιλίες σας με Ιάπωνες χωρίς internet: στο μετρό, στα βουνά, στα μικρά εστιατόρια.',
+    h1: 'Ένας μεταφραστής χωρίς internet για το ταξίδι σας στην Ιαπωνία',
+    intro: 'Το φορητό Wi-Fi τελειώνει και το σήμα χάνεται στο μετρό και στην ύπαιθρο. Το Sideby μεταφράζει τις συνομιλίες σας με Ιάπωνες εξ ολοκλήρου στο κινητό σας, οπότε λειτουργεί όπου κι αν βρίσκεστε.',
+    whyTitle: 'Γιατί χωρίς internet στην Ιαπωνία',
+    why: [
+      'Στα μικρά εστιατόρια, στα ριοκάν και στα μαγαζιά των χωριών σπάνια μιλούν αγγλικά, και εκεί ακριβώς το σήμα είναι πιο αδύναμο.',
+      'Οι βαθιοί σταθμοί του μετρό, τα ορεινά τρένα και τα νησιά μπορεί να σας αφήσουν χωρίς data τη στιγμή που χρειάζεται να ρωτήσετε κάτι.',
+      'Οι κατάλογοι και οι πινακίδες είναι συχνά μόνο στα ιαπωνικά: στρέψτε την κάμερα και διαβάστε τη μετάφραση πάνω στην εικόνα (Pro).',
+    ],
+    faq: [
+      { q: 'Μεταφράζει το Sideby ιαπωνικά χωρίς internet;', a: 'Ναι. Κατεβάστε τα ιαπωνικά και το μοντέλο ομιλίας μία φορά μέσω Wi-Fi πριν φύγετε. Μετά, η αναγνώριση ομιλίας και η μετάφραση γίνονται στο κινητό, ακόμη και σε λειτουργία πτήσης.' },
+      { q: 'Μπορεί ο άλλος να απαντήσει στα ιαπωνικά;', a: 'Ναι. Ο καθένας έχει το δικό του μικρόφωνο: εσείς μιλάτε τη γλώσσα σας, εκείνος ιαπωνικά, και το Sideby διαβάζει φωναχτά κάθε μετάφραση.' },
+    ],
+  },
+  sv: {
+    metaTitle: 'Offlineöversättare för Japan: prata utan internet | Sideby',
+    metaDesc: 'Ska du till Japan? Sideby översätter samtal på svenska och japanska högt utan internet: i tunnelbanan, i bergen, på små restauranger.',
+    h1: 'En offlineöversättare för din resa till Japan',
+    intro: 'Fickroutern tar slut och täckningen försvinner i tunnelbanan och på landsbygden. Sideby översätter dina samtal med japaner helt i telefonen, så den fungerar var du än är.',
+    whyTitle: 'Därför ska du vara offline i Japan',
+    why: [
+      'Små restauranger, ryokan och bybutiker talar sällan engelska, och det är just där täckningen är sämst.',
+      'Djupa tunnelbanestationer, bergståg och öar kan lämna dig utan data precis när du behöver fråga något.',
+      'Menyer och skyltar finns ofta bara på japanska: rikta kameran och läs översättningen på bilden (Pro).',
+    ],
+    faq: [
+      { q: 'Översätter Sideby japanska utan internet?', a: 'Ja. Ladda ned japanska och talmodellen en gång via wifi innan du åker. Sedan körs taligenkänning och översättning i telefonen, även i flygplansläge.' },
+      { q: 'Kan den andra svara på japanska?', a: 'Ja. Var och en har sin egen mikrofon: du talar ditt språk, de talar japanska, och Sideby läser upp varje översättning.' },
+    ],
+  },
+  no: {
+    metaTitle: 'Frakoblet oversetter for Japan: snakk uten internett | Sideby',
+    metaDesc: 'Skal du til Japan? Sideby oversetter samtaler på norsk og japansk høyt uten internett: på T-banen, i fjellet, på små restauranter.',
+    h1: 'En frakoblet oversetter for turen til Japan',
+    intro: 'Lommeruteren går tom og dekningen forsvinner på T-banen og på landsbygda. Sideby oversetter samtalene dine med japanere helt på telefonen, så den fungerer uansett hvor du er.',
+    whyTitle: 'Derfor bør du være frakoblet i Japan',
+    why: [
+      'Små restauranter, ryokan og landsbybutikker snakker sjelden engelsk, og det er nettopp der dekningen er svakest.',
+      'Dype T-banestasjoner, fjelltog og øyer kan gi deg null data akkurat når du trenger å spørre om noe.',
+      'Menyer og skilt er ofte bare på japansk: rett kameraet og les oversettelsen på bildet (Pro).',
+    ],
+    faq: [
+      { q: 'Oversetter Sideby japansk uten internett?', a: 'Ja. Last ned japansk og talemodellen én gang på wifi før du reiser. Etterpå kjører talegjenkjenning og oversettelse på telefonen, selv i flymodus. Din norske tale gjenkjennes av telefonens egen talegjenkjenning, som også fungerer uten nett når norsk er installert.' },
+      { q: 'Kan den andre svare på japansk?', a: 'Ja. Hver person har sin egen mikrofon: du snakker ditt språk, de snakker japansk, og Sideby leser opp hver oversettelse.' },
+    ],
+  },
+  fi: {
+    metaTitle: 'Offline-kääntäjä Japaniin: puhu ilman internetiä | Sideby',
+    metaDesc: 'Matkustatko Japaniin? Sideby kääntää suomen- ja japaninkieliset keskustelut ääneen ilman internetiä: metrossa, vuorilla, pienissä ravintoloissa.',
+    h1: 'Offline-kääntäjä Japanin-matkallesi',
+    intro: 'Taskumodeemin data loppuu ja kenttä katoaa metrossa ja maaseudulla. Sideby kääntää keskustelusi japanilaisten kanssa kokonaan puhelimessasi, joten se toimii missä tahansa.',
+    whyTitle: 'Miksi ilman verkkoa Japanissa',
+    why: [
+      'Pienissä ravintoloissa, ryokaneissa ja kyläkaupoissa puhutaan harvoin englantia, ja juuri siellä kenttä on heikoin.',
+      'Syvät metroasemat, vuoristojunat ja saaret voivat jättää sinut ilman dataa juuri kun pitäisi kysyä jotain.',
+      'Ruokalistat ja kyltit ovat usein vain japaniksi: osoita kameralla ja lue käännös kuvan päältä (Pro).',
+    ],
+    faq: [
+      { q: 'Kääntääkö Sideby japania ilman internetiä?', a: 'Kyllä. Lataa japani ja puhemalli kerran wifin kautta ennen lähtöä. Sen jälkeen puheentunnistus ja käännös toimivat puhelimessa, myös lentotilassa.' },
+      { q: 'Voiko toinen vastata japaniksi?', a: 'Kyllä. Kummallakin on oma mikrofoni: sinä puhut omaa kieltäsi, hän japania, ja Sideby lukee jokaisen käännöksen ääneen.' },
+    ],
+  },
 };
 export default japan;

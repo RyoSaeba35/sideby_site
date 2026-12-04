@@ -6,14 +6,13 @@ import Footer from './Footer.astro';
 import { DESTS, guidePath, guideExists, GUIDE_UI } from '../guides';
 import { FAMILY_UI, PAIRS, familyExists, familyPath } from '../family/content';
 import {
-  STRINGS, LOCALES, NATIVE_NAME, HREFLANG, homePath, price, PRICES, APP_STORE_URL,
+  STRINGS, LOCALES, NATIVE_NAME, HREFLANG, homePath, APP_STORE_URL,
   CONTACT_EMAIL, PACKAGE_ID, type Locale,
 } from '../i18n';
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 const t = STRINGS[lang];
-const p = (v: number) => price(lang, v);
 const site = Astro.site!;
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, homePath(l)])) as Record<Locale, string>;
 const g = GUIDE_UI[lang];
@@ -22,7 +21,7 @@ const fui = FAMILY_UI[lang];
 const pairs = PAIRS.filter((k) => familyExists(k, lang));
 
 const asian: Locale[] = ['zh', 'ja', 'ko'];
-const european: Locale[] = ['en', 'fr', 'de', 'es', 'it', 'nl', 'pl', 'pt'];
+const european: Locale[] = ['en', 'fr', 'de', 'es', 'it', 'nl', 'pl', 'pt', 'el', 'sv', 'no', 'fi'];
 
 const jsonLd = [
   {
@@ -153,14 +152,12 @@ const jsonLd = [
         </div>
         <div class="plan">
           <h3>{t.standard.t}</h3>
-          <p class="amount"><strong>{p(PRICES.stdMonth)}</strong> {t.perMonth}</p>
-          <p class="alt">{p(PRICES.stdWeek)} {t.perWeek}</p>
+          <p class="billing">{t.standard.sub}</p>
           <ul>{t.standard.items.map((i) => <li>{i}</li>)}</ul>
         </div>
         <div class="plan pro">
           <h3>{t.pro.t}</h3>
-          <p class="amount"><strong>{p(PRICES.proMonth)}</strong> {t.perMonth}</p>
-          <p class="alt">{p(PRICES.proLife)} {t.lifetime}</p>
+          <p class="billing">{t.pro.sub}</p>
           <ul>{t.pro.items.map((i) => <li>{i}</li>)}</ul>
         </div>
       </div>

@@ -171,5 +171,73 @@ const china: GuideContent = {
       { q: '어떤 중국어를 지원하나요?', a: '중국 본토에서 쓰는 표준 중국어(만다린)이며 간체자로 표시됩니다.' },
     ],
   },
+  el: {
+    metaTitle: 'Μεταφραστής χωρίς internet για την Κίνα, χωρίς VPN | Sideby',
+    metaDesc: 'Το Google Translate χρειάζεται VPN στην ηπειρωτική Κίνα. Το Sideby μεταφράζει συνομιλίες στα μανδαρινικά στο κινητό σας χωρίς internet. Ρυθμίστε το πριν πετάξετε.',
+    h1: 'Ένας μεταφραστής χωρίς internet για το ταξίδι σας στην Κίνα',
+    intro: 'Στην ηπειρωτική Κίνα, οι υπηρεσίες της Google, όπως το Google Translate, είναι αποκλεισμένες χωρίς VPN. Το Sideby λειτουργεί εξ ολοκλήρου στο κινητό σας: μόλις κατεβάσετε τις γλώσσες, μεταφράζει μανδαρινικά χωρίς καμία σύνδεση.',
+    whyTitle: 'Γιατί χωρίς internet στην Κίνα',
+    why: [
+      'Χωρίς VPN και χωρίς περιαγωγή: η μετάφραση, η αναγνώριση ομιλίας και οι φωνές λειτουργούν εκτός σύνδεσης.',
+      'Έξω από τα μεγάλα ξενοδοχεία λίγοι μιλούν αγγλικά, από τους οδηγούς ταξί μέχρι τους πάγκους με φαγητό του δρόμου.',
+      'Οι κατάλογοι, οι πινακίδες και οι ετικέτες είναι σε κινέζικους χαρακτήρες: στρέψτε την κάμερα και διαβάστε τη μετάφραση πάνω στην εικόνα (Pro).',
+    ],
+    note: { t: 'Ρυθμίστε τα όλα πριν προσγειωθείτε', d: 'Τα πακέτα γλωσσών και οι φωνές κατεβαίνουν από διακομιστές της Google, που δεν είναι προσβάσιμοι από την ηπειρωτική Κίνα. Κατεβάστε τα κινέζικα, το μοντέλο ομιλίας και την κινέζικη φωνή του κινητού σας στο σπίτι, και δοκιμάστε σε λειτουργία πτήσης.' },
+    faq: [
+      { q: 'Λειτουργεί το Sideby στην Κίνα χωρίς VPN;', a: 'Ναι, αφού το ρυθμίσετε. Η μετάφραση και η αναγνώριση ομιλίας γίνονται στο κινητό και δεν χρειάζεται να επικοινωνήσουν με κανέναν διακομιστή. Απλώς κατεβάστε τα πάντα πριν φύγετε.' },
+      { q: 'Ποια κινέζικα χρησιμοποιεί το Sideby;', a: 'Τα μανδαρινικά, γραμμένα με απλοποιημένους χαρακτήρες, όπως στην ηπειρωτική Κίνα.' },
+    ],
+  },
+  sv: {
+    metaTitle: 'Offlineöversättare för Kina: fungerar utan VPN | Sideby',
+    metaDesc: 'Google Översätt kräver VPN i Fastlandskina. Sideby översätter samtal på mandarin i din telefon utan internet. Ställ in den innan du flyger.',
+    h1: 'En offlineöversättare för din resa till Kina',
+    intro: 'I Fastlandskina är Googles tjänster, som Google Översätt, blockerade utan VPN. Sideby körs helt i din telefon: när dina språk är nedladdade översätter den mandarin helt utan anslutning.',
+    whyTitle: 'Därför ska du vara offline i Kina',
+    why: [
+      'Ingen VPN och ingen roaming behövs: översättning, taligenkänning och röster fungerar offline.',
+      'Utanför de stora hotellen talar få engelska, från taxichaufförer till gatukök.',
+      'Menyer, skyltar och etiketter är skrivna med kinesiska tecken: rikta kameran och läs översättningen på bilden (Pro).',
+    ],
+    note: { t: 'Ställ in allt innan du landar', d: 'Språkpaket och röster laddas ned från Googles servrar, som inte går att nå från Fastlandskina. Ladda ned kinesiska, talmodellen och telefonens kinesiska röst hemma och testa sedan i flygplansläge.' },
+    faq: [
+      { q: 'Fungerar Sideby i Kina utan VPN?', a: 'Ja, när den är inställd. Översättning och taligenkänning körs i telefonen och behöver inte nå någon server. Ladda bara ned allt innan du åker.' },
+      { q: 'Vilken kinesiska använder Sideby?', a: 'Mandarin, skriven med förenklade tecken, som i Fastlandskina.' },
+    ],
+  },
+  no: {
+    metaTitle: 'Frakoblet oversetter for Kina: fungerer uten VPN | Sideby',
+    metaDesc: 'Google Oversetter krever VPN på det kinesiske fastlandet. Sideby oversetter samtaler på mandarin på telefonen uten internett. Sett den opp før du reiser.',
+    h1: 'En frakoblet oversetter for turen til Kina',
+    intro: 'På det kinesiske fastlandet er Googles tjenester, som Google Oversetter, blokkert uten VPN. Sideby kjører helt på telefonen din: når språkene er lastet ned, oversetter den mandarin helt uten tilkobling.',
+    whyTitle: 'Derfor bør du være frakoblet i Kina',
+    why: [
+      'Ingen VPN og ingen roaming: oversettelse, talegjenkjenning og stemmer fungerer uten nett.',
+      'Utenfor de store hotellene snakker få engelsk, fra drosjesjåfører til gatekjøkken.',
+      'Menyer, skilt og etiketter er skrevet med kinesiske tegn: rett kameraet og les oversettelsen på bildet (Pro).',
+    ],
+    note: { t: 'Sett opp alt før du lander', d: 'Språkpakker og stemmer lastes ned fra Googles servere, som ikke kan nås fra det kinesiske fastlandet. Last ned kinesisk, talemodellen og telefonens kinesiske stemme hjemme, og test i flymodus. Sørg også for at norsk er installert for frakoblet talegjenkjenning på telefonen.' },
+    faq: [
+      { q: 'Fungerer Sideby i Kina uten VPN?', a: 'Ja, når den er satt opp. Oversettelse og talegjenkjenning kjører på telefonen og trenger ikke kontakt med noen server. Last bare ned alt før du reiser.' },
+      { q: 'Hvilken kinesisk bruker Sideby?', a: 'Mandarin, skrevet med forenklede tegn, slik som på det kinesiske fastlandet.' },
+    ],
+  },
+  fi: {
+    metaTitle: 'Offline-kääntäjä Kiinaan: toimii ilman VPN:ää | Sideby',
+    metaDesc: 'Google Kääntäjä vaatii Manner-Kiinassa VPN:n. Sideby kääntää mandariinikiinan keskustelut puhelimessasi ilman internetiä. Ota se käyttöön ennen lentoa.',
+    h1: 'Offline-kääntäjä Kiinan-matkallesi',
+    intro: 'Manner-Kiinassa Googlen palvelut, kuten Google Kääntäjä, ovat estettyjä ilman VPN:ää. Sideby toimii kokonaan puhelimessasi: kun kielet on ladattu, se kääntää mandariinikiinaa täysin ilman yhteyttä.',
+    whyTitle: 'Miksi ilman verkkoa Kiinassa',
+    why: [
+      'Ei VPN:ää eikä roamingia: käännös, puheentunnistus ja äänet toimivat ilman verkkoa.',
+      'Suurten hotellien ulkopuolella harva puhuu englantia, taksikuskeista katukeittiöihin.',
+      'Ruokalistat, kyltit ja etiketit ovat kiinalaisilla merkeillä: osoita kameralla ja lue käännös kuvan päältä (Pro).',
+    ],
+    note: { t: 'Valmistele kaikki ennen laskeutumista', d: 'Kielipaketit ja äänet ladataan Googlen palvelimilta, joihin ei pääse Manner-Kiinasta. Lataa kiina, puhemalli ja puhelimen kiinankielinen ääni kotona ja testaa sitten lentotilassa.' },
+    faq: [
+      { q: 'Toimiiko Sideby Kiinassa ilman VPN:ää?', a: 'Kyllä, kun se on otettu käyttöön. Käännös ja puheentunnistus toimivat puhelimessa eivätkä tarvitse yhteyttä mihinkään palvelimeen. Lataa vain kaikki ennen lähtöä.' },
+      { q: 'Mitä kiinaa Sideby käyttää?', a: 'Mandariinikiinaa yksinkertaistetuilla merkeillä, kuten Manner-Kiinassa.' },
+    ],
+  },
 };
 export default china;

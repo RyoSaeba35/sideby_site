@@ -161,5 +161,69 @@ const korea: GuideContent = {
       { q: 'タクシーの運転手とも使えますか？', a: 'はい。スマホをふたりの間に置いて交互に話すか、画面を見せてください。訳文が大きく表示され、読み上げられます。' },
     ],
   },
+  el: {
+    metaTitle: 'Μεταφραστής χωρίς internet για τη Νότια Κορέα | Sideby',
+    metaDesc: 'Ταξιδεύετε στη Νότια Κορέα; Το Sideby μεταφράζει φωναχτά συνομιλίες στα κορεατικά στο κινητό σας χωρίς internet: αγορές, ταξί, μικρά εστιατόρια.',
+    h1: 'Ένας μεταφραστής χωρίς internet για το ταξίδι σας στη Νότια Κορέα',
+    intro: 'Η Σεούλ έχει παντού σήμα, αλλά οι πραγματικές συνομιλίες γίνονται στις αγορές, στα ταξί και στα μικρά οικογενειακά εστιατόρια, συχνά μόνο στα κορεατικά. Το Sideby τις μεταφράζει στο κινητό σας, με ή χωρίς σήμα.',
+    whyTitle: 'Γιατί χωρίς internet στη Νότια Κορέα',
+    why: [
+      'Οι οδηγοί ταξί, οι πάγκοι στις αγορές και οι μεγαλύτεροι καταστηματάρχες συχνά μιλούν λίγα αγγλικά.',
+      'Δεν χρειάζεστε τοπική κάρτα SIM ή περιαγωγή: το Sideby λειτουργεί όταν τελειώσουν τα data σας.',
+      'Οι κατάλογοι είναι συχνά γραμμένοι μόνο σε χανγκούλ: στρέψτε την κάμερα και διαβάστε τη μετάφραση πάνω στην εικόνα (Pro).',
+    ],
+    faq: [
+      { q: 'Μεταφράζει το Sideby κορεατικά χωρίς internet;', a: 'Ναι. Κατεβάστε τα κορεατικά και το μοντέλο ομιλίας μία φορά μέσω Wi-Fi πριν το ταξίδι. Μετά, όλα γίνονται στο κινητό σας, ακόμη και σε λειτουργία πτήσης.' },
+      { q: 'Μπορώ να το χρησιμοποιήσω με έναν οδηγό ταξί;', a: 'Ναι. Βάλτε το κινητό ανάμεσά σας και μιλήστε με τη σειρά, ή δείξτε την οθόνη: η μετάφραση εμφανίζεται με μεγάλα γράμματα και διαβάζεται φωναχτά.' },
+    ],
+  },
+  sv: {
+    metaTitle: 'Offlineöversättare för Sydkorea: prata utan internet | Sideby',
+    metaDesc: 'Ska du till Sydkorea? Sideby översätter samtal på koreanska högt i din telefon utan internet: marknader, taxi, små restauranger.',
+    h1: 'En offlineöversättare för din resa till Sydkorea',
+    intro: 'Seoul har täckning överallt, men de riktiga samtalen sker på marknader, i taxi och på små familjerestauranger, ofta bara på koreanska. Sideby översätter dem i din telefon, med eller utan täckning.',
+    whyTitle: 'Därför ska du vara offline i Sydkorea',
+    why: [
+      'Taxichaufförer, marknadsstånd och äldre butiksägare talar ofta lite engelska.',
+      'Inget lokalt SIM-kort eller roaming behövs: Sideby fortsätter fungera när din data tar slut.',
+      'Menyer är ofta skrivna bara på hangul: rikta kameran och läs översättningen på bilden (Pro).',
+    ],
+    faq: [
+      { q: 'Översätter Sideby koreanska utan internet?', a: 'Ja. Ladda ned koreanska och talmodellen en gång via wifi före resan. Sedan körs allt i telefonen, även i flygplansläge.' },
+      { q: 'Kan jag använda den med en taxichaufför?', a: 'Ja. Lägg telefonen mellan er och tala i tur och ordning, eller visa skärmen: översättningen visas i stor text och läses upp.' },
+    ],
+  },
+  no: {
+    metaTitle: 'Frakoblet oversetter for Sør-Korea: snakk uten internett | Sideby',
+    metaDesc: 'Skal du til Sør-Korea? Sideby oversetter samtaler på koreansk høyt på telefonen uten internett: markeder, drosjer, små restauranter.',
+    h1: 'En frakoblet oversetter for turen til Sør-Korea',
+    intro: 'Seoul har dekning overalt, men de ekte samtalene skjer på markeder, i drosjer og på små familierestauranter, ofte bare på koreansk. Sideby oversetter dem på telefonen, med eller uten dekning.',
+    whyTitle: 'Derfor bør du være frakoblet i Sør-Korea',
+    why: [
+      'Drosjesjåfører, markedsboder og eldre butikkeiere snakker ofte lite engelsk.',
+      'Ingen lokalt SIM-kort eller roaming: Sideby fortsetter å fungere når dataen er brukt opp.',
+      'Menyer er ofte skrevet bare på hangul: rett kameraet og les oversettelsen på bildet (Pro).',
+    ],
+    faq: [
+      { q: 'Oversetter Sideby koreansk uten internett?', a: 'Ja. Last ned koreansk og talemodellen én gang på wifi før turen. Etterpå kjører alt på telefonen, selv i flymodus.' },
+      { q: 'Kan jeg bruke den med en drosjesjåfør?', a: 'Ja. Legg telefonen mellom dere og snakk etter tur, eller vis skjermen: oversettelsen vises i stor tekst og leses opp.' },
+    ],
+  },
+  fi: {
+    metaTitle: 'Offline-kääntäjä Etelä-Koreaan: puhu ilman internetiä | Sideby',
+    metaDesc: 'Matkustatko Etelä-Koreaan? Sideby kääntää koreankieliset keskustelut ääneen puhelimessasi ilman internetiä: torit, taksit, pienet ravintolat.',
+    h1: 'Offline-kääntäjä Etelä-Korean-matkallesi',
+    intro: 'Soulissa on kenttää kaikkialla, mutta todelliset keskustelut käydään toreilla, takseissa ja pienissä perheravintoloissa, usein vain koreaksi. Sideby kääntää ne puhelimessasi, kentän kanssa tai ilman.',
+    whyTitle: 'Miksi ilman verkkoa Etelä-Koreassa',
+    why: [
+      'Taksikuskit, torikauppiaat ja vanhemmat kauppiaat puhuvat usein vähän englantia.',
+      'Paikallista SIM-korttia tai roamingia ei tarvita: Sideby toimii, vaikka data loppuisi.',
+      'Ruokalistat ovat usein vain hangulilla: osoita kameralla ja lue käännös kuvan päältä (Pro).',
+    ],
+    faq: [
+      { q: 'Kääntääkö Sideby koreaa ilman internetiä?', a: 'Kyllä. Lataa korea ja puhemalli kerran wifin kautta ennen matkaa. Sen jälkeen kaikki toimii puhelimessa, myös lentotilassa.' },
+      { q: 'Voinko käyttää sitä taksikuskin kanssa?', a: 'Kyllä. Aseta puhelin väliinne ja puhukaa vuorotellen, tai näytä näyttöä: käännös näkyy isolla tekstillä ja luetaan ääneen.' },
+    ],
+  },
 };
 export default korea;
