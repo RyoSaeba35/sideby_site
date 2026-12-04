@@ -1,17 +1,37 @@
 ---
+/**
+ * Official store badges. Drop the official artwork in /public/badges/:
+ *   google-play-<lang>.svg (or .png)   app-store-<lang>.svg (or .png)
+ * Missing language falls back to -en, missing file falls back to a text badge.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
 import { STRINGS, playUrl, APP_STORE_URL, type Locale } from '../i18n';
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 const t = STRINGS[lang];
+const dir = path.join(process.cwd(), 'public', 'badges');
+const pick = (base: string) =>
+  [lang, 'en'].flatMap((l) => ['svg', 'png'].map((ext) => `${base}-${l}.${ext}`)).find((f) => fs.existsSync(path.join(dir, f)));
+
+const SMALL: Record<Locale, [string, string]> = {
+  en: ['GET IT ON', 'Download on the'], fr: ['DISPONIBLE SUR', 'Télécharger dans l’'], de: ['JETZT BEI', 'Laden im'],
+  es: ['DISPONIBLE EN', 'Descargar en el'], it: ['DISPONIBILE SU', 'Scarica su'], nl: ['ONTDEK HET OP', 'Download in de'],
+  pl: ['POBIERZ Z', 'Pobierz z'], pt: ['DISPONÍVEL NO', 'Descarregar na'], zh: ['下载应用，请到', '下载自'],
+  ja: ['今すぐダウンロード', 'ダウンロード'], ko: ['다운로드하기', '다운로드'],
+};
+const badges = [
+  { href: playUrl(lang), file: pick('google-play'), small: SMALL[lang][0], big: 'Google Play', label: t.cta },
+  { href: APP_STORE_URL, file: pick('app-store'), small: SMALL[lang][1], big: 'App Store', label: t.ctaApple },
+];
 ---
 <div class="ctas">
-  <a class="cta" href={playUrl(lang)} rel="noopener">
-    <svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path fill="currentColor" d="M1 1.2v19.6c0 .7.8 1.1 1.4.7l16.2-9.8c.6-.3.6-1.1 0-1.4L2.4.5C1.8.1 1 .5 1 1.2Z"/></svg>
-    {t.cta}
-  </a>
-  <a class="cta" href={APP_STORE_URL} rel="noopener">
-    <svg width="20" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.5c-1.6-1.3-4.3-1.6-6 .2-2.2 2.3-1.6 6.6.3 9.6 1.2 1.9 2.6 3.4 4 2.9.8-.3 1.2-.5 1.7-.5s.9.2 1.7.5c1.4.5 2.8-1 4-2.9 1.9-3 2.5-7.3.3-9.6-1.7-1.8-4.4-1.5-6-.2z"/><path d="M12 7.5c0-2.2 1.2-4 3.5-4.5"/></svg>
-    {t.ctaApple}
-  </a>
+  {badges.map((b) => (
+    <a class="store-badge" href={b.href} rel="noopener" aria-label={b.label}>
+      {b.file
+        ? <img src={`/badges/${b.file}`} alt={b.label} />
+        : <span class="store-badge-text"><small>{b.small}</small><strong>{b.big}</strong></span>}
+    </a>
+  ))}
 </div>
