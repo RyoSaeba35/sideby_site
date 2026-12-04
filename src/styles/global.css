@@ -80,6 +80,10 @@ h1 { font-size: clamp(2.4rem, 6.2vw, 4.4rem); font-weight: 750; max-width: 14ch;
 }
 .cta:hover { background: var(--brand); color: #fff; }
 @media (prefers-color-scheme: dark) { .cta { background: var(--app-mint); color: #10392f; } .cta:hover { background: var(--mint); color: #10392f; } }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.ctas .cta { margin-top: 0; }
+.closing .ctas { justify-content: center; }
+.guide .closing .ctas { justify-content: flex-start; }
 .note { margin-top: 12px; font-size: 0.95rem; color: var(--muted); }
 
 /* The phone: Sideby's face-to-face screen, the one memorable thing on the page */

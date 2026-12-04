@@ -1,18 +1,18 @@
 ---
+import StoreButtons from './StoreButtons.astro';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
 import { DESTS, guidePath, guideExists, GUIDE_UI } from '../guides';
 import { FAMILY_UI, PAIRS, familyExists, familyPath } from '../family/content';
 import {
-  STRINGS, LOCALES, NATIVE_NAME, HREFLANG, homePath, playUrl, price, PRICES,
+  STRINGS, LOCALES, NATIVE_NAME, HREFLANG, homePath, price, PRICES, APP_STORE_URL,
   CONTACT_EMAIL, PACKAGE_ID, type Locale,
 } from '../i18n';
 
 interface Props { lang: Locale }
 const { lang } = Astro.props;
 const t = STRINGS[lang];
-const store = playUrl(lang);
 const p = (v: number) => price(lang, v);
 const site = Astro.site!;
 const alternates = Object.fromEntries(LOCALES.map((l) => [l, homePath(l)])) as Record<Locale, string>;
@@ -30,12 +30,13 @@ const jsonLd = [
     '@type': 'MobileApplication',
     name: 'Sideby',
     description: t.metaDesc,
-    operatingSystem: 'Android',
+    operatingSystem: 'Android, iOS',
     applicationCategory: 'TravelApplication',
     inLanguage: LOCALES.map((l) => HREFLANG[l]),
     url: new URL(homePath(lang), site).href,
     downloadUrl: `https://play.google.com/store/apps/details?id=${PACKAGE_ID}`,
     installUrl: `https://play.google.com/store/apps/details?id=${PACKAGE_ID}`,
+    sameAs: [APP_STORE_URL],
     image: new URL('/og.png', site).href,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
     publisher: { '@type': 'Organization', name: 'Galerne Studio', email: CONTACT_EMAIL },
@@ -59,10 +60,7 @@ const jsonLd = [
       <div class="hero-text">
         <h1>{t.heroTitle}</h1>
         <p class="lede">{t.heroText}</p>
-        <a class="cta" href={store} rel="noopener">
-          <svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path fill="currentColor" d="M1 1.2v19.6c0 .7.8 1.1 1.4.7l16.2-9.8c.6-.3.6-1.1 0-1.4L2.4.5C1.8.1 1 .5 1 1.2Z"/></svg>
-          {t.cta}
-        </a>
+        <StoreButtons lang={lang} />
         <p class="note">{t.ctaNote}</p>
       </div>
 
@@ -180,10 +178,7 @@ const jsonLd = [
     </section>
 
     <section class="closing wrap">
-      <a class="cta" href={store} rel="noopener">
-        <svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path fill="currentColor" d="M1 1.2v19.6c0 .7.8 1.1 1.4.7l16.2-9.8c.6-.3.6-1.1 0-1.4L2.4.5C1.8.1 1 .5 1 1.2Z"/></svg>
-        {t.cta}
-      </a>
+      <StoreButtons lang={lang} />
       <p class="note">{t.ctaNote}</p>
     </section>
   </main>

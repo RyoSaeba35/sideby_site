@@ -30,6 +30,7 @@ export interface Strings {
   heroTitle: string;
   heroText: string;
   cta: string;
+  ctaApple: string;
   ctaNote: string;
   demo: { mine: string; theirs: string; theirsLang: Locale; replyTheirs: string; replyMine: string };
   demoLabel: string;

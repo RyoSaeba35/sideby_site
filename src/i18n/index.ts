@@ -17,6 +17,9 @@ const PLAY_HL: Record<Locale, string> = {
 export const playUrl = (l: Locale) =>
   `https://play.google.com/store/apps/details?id=${PACKAGE_ID}&hl=${PLAY_HL[l]}`;
 
+export const APP_STORE_ID = '6841928588';
+export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
+
 /** Path of the home page for a locale: English at the root, others under /xx/ */
 export const homePath = (l: Locale) => (l === DEFAULT_LOCALE ? '/' : `/${l}/`);
 

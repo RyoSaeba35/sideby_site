@@ -1,8 +1,9 @@
 ---
+import StoreButtons from './StoreButtons.astro';
 import Base from '../layouts/Base.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
-import { STRINGS, LOCALES, homePath, playUrl, type Locale } from '../i18n';
+import { STRINGS, LOCALES, homePath, type Locale } from '../i18n';
 import { FAMILY, FAMILY_UI, PAIRS, familyExists, familyPath, type PairKey } from '../family/content';
 
 interface Props { lang: Locale; pair: PairKey }
@@ -10,7 +11,6 @@ const { lang, pair } = Astro.props;
 const t = STRINGS[lang];
 const ui = FAMILY_UI[lang]!;
 const page = FAMILY[pair][lang]!;
-const store = playUrl(lang);
 const site = Astro.site!;
 const path = familyPath(lang, pair);
 const alternates = Object.fromEntries(
@@ -33,7 +33,6 @@ const jsonLd = [
     mainEntity: page.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   },
 ];
-const playIcon = '<svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path fill="currentColor" d="M1 1.2v19.6c0 .7.8 1.1 1.4.7l16.2-9.8c.6-.3.6-1.1 0-1.4L2.4.5C1.8.1 1 .5 1 1.2Z"/></svg>';
 ---
 <Base lang={lang} path={path} alternates={alternates} title={page.metaTitle} description={page.metaDesc} jsonLd={jsonLd}>
   <Header lang={lang} alternates={alternates} />
@@ -44,7 +43,7 @@ const playIcon = '<svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="t
       </nav>
       <h1>{page.h1}</h1>
       <p class="lede">{page.intro}</p>
-      <a class="cta" href={store} rel="noopener"><Fragment set:html={playIcon} />{t.cta}</a>
+      <StoreButtons lang={lang} />
       <p class="note">{t.ctaNote}</p>
 
       <section aria-labelledby="moments-h">
@@ -68,7 +67,7 @@ const playIcon = '<svg width="20" height="22" viewBox="0 0 20 22" aria-hidden="t
       </section>
 
       <section class="closing">
-        <a class="cta" href={store} rel="noopener"><Fragment set:html={playIcon} />{t.cta}</a>
+        <StoreButtons lang={lang} />
         <p class="note">{t.ctaNote}</p>
       </section>
 
